@@ -1,0 +1,13 @@
+.streamlit/secrets.toml
+.DS_Store
+.idea/
+.history/
+.vscode/
+.env
+*/__pycache__/
+*/.DS_Store
+*.log
+*.pyc
+*.crt
+notebooks/
+PLANNING.md
